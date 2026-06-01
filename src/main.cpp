@@ -4,8 +4,8 @@
 #include <ModbusMaster.h>
 
 // ================= RS485 PINS (T-SimHat P2) =================
-#define RS485_RX   18
-#define RS485_TX   19
+#define RS485_RX   17
+#define RS485_TX   18
 #define RS485_DIR  23   // DE/RE control pin
 
 HardwareSerial RS485Serial(1);
